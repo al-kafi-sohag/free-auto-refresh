@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eef4ff">
+<title>Refresh vs Hard Refresh: What Is the Difference?</title>
+<meta name="description" content="Refresh reloads a page and may reuse saved files. Hard refresh asks for new ones. Here is a plain explanation, a simple table, and when to use each.">
+<meta name="keywords" content="refresh vs hard refresh, normal refresh vs hard refresh, soft refresh vs hard refresh, reload vs hard reload, what is a hard refresh">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://freeautorefresh.com/blog/refresh-vs-hard-refresh/">
+<meta property="og:site_name" content="Free Auto Refresh">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Refresh vs Hard Refresh: What Is the Difference?">
+<meta property="og:description" content="Refresh reloads a page and may reuse saved files. Hard refresh asks for new ones. Here is a plain explanation, a simple table, and when to use each.">
+<meta property="og:url" content="https://freeautorefresh.com/blog/refresh-vs-hard-refresh/">
+<meta property="og:image" content="https://freeautorefresh.com/assets/poster.png">
+<meta property="og:image:alt" content="Free Auto Refresh: auto refresh and page monitor browser extension">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Refresh vs Hard Refresh: What Is the Difference?">
+<meta name="twitter:description" content="Refresh reloads a page and may reuse saved files. Hard refresh asks for new ones. Here is a plain explanation, a simple table, and when to use each.">
+<meta name="twitter:image" content="https://freeautorefresh.com/assets/poster.png">
+<meta name="google-site-verification" content="ww9t1NvE40Omq86n1bNGdVptryQJXYkv5f0-MjdqTqM">
+<meta name="msvalidate.01" content="3CB45458A679463A21F05BA747535729">
+<link rel="icon" href="../../assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/blog.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://freeautorefresh.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://freeautorefresh.com/blog/"},{"@type":"ListItem","position":3,"name":"Refresh vs Hard Refresh: What Is the Difference?","item":"https://freeautorefresh.com/blog/refresh-vs-hard-refresh/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Refresh vs Hard Refresh: What Is the Difference?","description":"Refresh reloads a page and may reuse saved files. Hard refresh asks for new ones. Here is a plain explanation, a simple table, and when to use each.","datePublished":"2026-12-01","dateModified":"2026-12-01","mainEntityOfPage":"https://freeautorefresh.com/blog/refresh-vs-hard-refresh/","image":"https://freeautorefresh.com/assets/poster.png","author":{"@type":"Person","name":"Al Kafi Sohag"},"publisher":{"@type":"Organization","name":"Free Auto Refresh","logo":{"@type":"ImageObject","url":"https://freeautorefresh.com/assets/logo.png"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is hard refresh safe?","acceptedAnswer":{"@type":"Answer","text":"Yes. It only downloads the page's files again. It does not delete your personal data."}},{"@type":"Question","name":"Should I hard refresh every time?","acceptedAnswer":{"@type":"Answer","text":"No. It is slower and uses more data. Keep it for pages that look wrong."}},{"@type":"Question","name":"Is a hard refresh the same as clearing the cache?","acceptedAnswer":{"@type":"Answer","text":"No. A hard refresh deals with the page you are on. Clearing the cache removes saved files for many sites."}}]}</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TDRSSHNG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="0e39LuQQV0pCGlmMG0aqvA" async></script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zcmctmdktt");
+    (function(ok){
+        try{ok=localStorage.getItem("cookie-consent")==="accepted"}catch(e){}
+        clarity("consentv2",{ad_Storage:"denied",analytics_Storage:ok?"granted":"denied"});
+    })(false);
+</script>
+</head>
+<body data-ga="G-0DTP2D307V">
+
+<header class="site-header">
+  <div class="page-width nav-shell">
+    <a class="brand" href="../../"><img src="../../assets/logo.png" alt="Free Auto Refresh logo" width="31" height="31">Free Auto Refresh</a>
+    <nav class="desktop-nav" aria-label="Main"><a href="../../">Home</a><a href="../../features/">Features</a><a href="../../use-cases/">Use cases</a><a href="../../guides/">Guides</a><a href="../../blog/" aria-current="page">Blog</a><a href="../../faq/">FAQ</a></nav>
+    <a class="nav-cta" href="https://chromewebstore.google.com/detail/kppnomplbmbngkolabchhbfkhkmdemdp" target="_blank" rel="noopener">Add to Chrome <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M7 7h10v10" /> <path d="M7 17 17 7" /> </svg></a>
+    <button class="mobile-nav-toggle" id="navToggle" type="button" aria-controls="mobileNav" aria-expanded="false" aria-label="Menu"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /> </svg></button>
+  </div>
+  <nav class="mobile-nav-menu" id="mobileNav" aria-label="Mobile"><a href="../../">Home</a><a href="../../features/">Features</a><a href="../../use-cases/">Use cases</a><a href="../../guides/">Guides</a><a href="../../blog/" aria-current="page">Blog</a><a href="../../faq/">FAQ</a><a href="https://chromewebstore.google.com/detail/kppnomplbmbngkolabchhbfkhkmdemdp" target="_blank" rel="noopener">Add to Chrome</a><a href="https://addons.mozilla.org/en-US/firefox/addon/free-auto-refresh-extension/" target="_blank" rel="noopener">Add to Firefox</a></nav>
+</header>
+
+<main>
+
+  <section class="page-width bl-head">
+    <nav class="crumbs" aria-label="Breadcrumb" style="justify-content:center"><a href="../../">Home</a><span>/</span><a href="../../blog/">Blog</a><span>/</span><span>How-to</span></nav>
+    <span class="bl-badge" style="margin-top:18px">How-to</span>
+    <h1>Refresh or <span>hard refresh?</span></h1>
+    <p class="hero-description">They look alike and both reload the page. The difference is what your browser does with the files it already saved.</p>
+    <div class="bl-meta"><span>Al Kafi Sohag</span><i></i><span>Dec 1, 2026</span><i></i><span>2 min read</span></div>
+    <div class="install-links"><a class="button-primary" href="https://chromewebstore.google.com/detail/kppnomplbmbngkolabchhbfkhkmdemdp" target="_blank" rel="noopener">Add to Chrome <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a><a class="button-secondary" href="https://addons.mozilla.org/en-US/firefox/addon/free-auto-refresh-extension/" target="_blank" rel="noopener">Add to Firefox</a></div>
+    <figure class="bl-banner"><img src="../../assets/img/blog/refresh-vs-hard-refresh.webp" alt="Comparing a normal reload with a hard reload" width="1200" height="751"><figcaption>Same page, different source of files</figcaption></figure>
+  </section>
+
+  <section class="page-width bl-layout">
+    <article class="bl-content">
+        <h2 id="think-of-it-like-this">Think of it like this</h2>
+        <p>Your browser saves pieces of websites, such as pictures, styles and scripts. This saved pile is the <strong>cache</strong>. It means the next visit is faster.</p><ul><li><strong>Refresh:</strong> load the page again, and reuse saved files where the website allows it.</li><li><strong>Hard refresh:</strong> load the page again and ask the website for new copies instead.</li></ul>
+        <h2 id="side-by-side">Side by side</h2>
+        <ul><li><strong>Speed:</strong> a refresh is usually faster. A hard refresh downloads more.</li><li><strong>Data used:</strong> a hard refresh uses more.</li><li><strong>Sign in:</strong> both normally keep you signed in.</li><li><strong>Windows keys:</strong> F5 or Ctrl + R to refresh. Ctrl + F5 or Ctrl + Shift + R to hard refresh.</li><li><strong>Mac keys:</strong> Command + R to refresh. Command + Shift + R to hard refresh in Chrome and Firefox. Safari uses Option + Command + R.</li></ul>
+        <aside class="bl-inline-cta"><h3>Skip the manual reloads</h3><p>Free Auto Refresh reloads a tab on a timer and can alert you when a page changes. Free, private, no account.</p><div class="install-links"><a class="button-primary" href="https://chromewebstore.google.com/detail/kppnomplbmbngkolabchhbfkhkmdemdp" target="_blank" rel="noopener">Add to Chrome <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a><a class="button-secondary" href="https://addons.mozilla.org/en-US/firefox/addon/free-auto-refresh-extension/" target="_blank" rel="noopener">Add to Firefox</a></div></aside>
+        <h2 id="when-a-normal-refresh-is-enough">When a normal refresh is enough</h2>
+        <p>Use it for news, scores, email, order status and anything where the information changes. Well built sites tell the browser to check for new content, so a normal reload picks it up.</p>
+        <h2 id="when-to-hard-refresh">When to hard refresh</h2>
+        <p>Use it when the page looks broken or old: a layout that is all over the place, a button that does nothing after a site update, or a picture that was replaced but still shows the old one.</p>
+        <h2 id="what-a-hard-refresh-cannot-do">What a hard refresh cannot do</h2>
+        <p>It does not delete your history, cookies or passwords. It also cannot fix a problem on the website's server. If the page is still old, you may need to <a href="../../blog/clear-cache-for-one-website/">clear data for that one site</a>, or simply wait.</p><p>Need either kind on repeat? <a href="../../features/auto-refresh-timer/">Free Auto Refresh</a> does normal reloads on a timer, and <a href="../../features/hard-reload-bypass-cache/">hard reloads</a> if you switch that on.</p>
+    </article>
+    <aside class="bl-side">
+      <div class="bl-box bl-toc-box"><h2>On this page</h2><nav class="bl-toc" aria-label="On this page"><a href="#think-of-it-like-this">Think of it like this</a><a href="#side-by-side">Side by side</a><a href="#when-a-normal-refresh-is-enough">When a normal refresh is enough</a><a href="#when-to-hard-refresh">When to hard refresh</a><a href="#what-a-hard-refresh-cannot-do">What a hard refresh cannot do</a></nav></div>
+      <div class="bl-box bl-install"><h2>Free for Chrome and Firefox</h2><p>Auto refresh and page alerts in one small extension. No account.</p><div class="install-links"><a class="button-primary" href="https://chromewebstore.google.com/detail/kppnomplbmbngkolabchhbfkhkmdemdp" target="_blank" rel="noopener">Add to Chrome <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a><a class="button-secondary" href="https://addons.mozilla.org/en-US/firefox/addon/free-auto-refresh-extension/" target="_blank" rel="noopener">Add to Firefox</a></div></div>
+      <div class="bl-box"><h2>Related</h2><div class="bl-rel"><a href="../../guides/how-to-hard-refresh/"><span>How to hard refresh</span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a><a href="../../blog/empty-cache-and-hard-reload/"><span>Empty cache and hard reload</span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a><a href="../../blog/refresh-page-on-mac/"><span>Refresh on Mac</span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a></div></div>
+    </aside>
+  </section>
+
+  <section class="page-width" style="margin-top:8px">
+    <div class="bl-pn" style="max-width:700px;margin-inline:auto">
+      <a href="../../blog/refresh-page-on-mac/"><small>&larr; Previous</small><strong>How to Refresh a Page on a Mac (Safari, Chrome and Firefox)</strong></a>
+      <a class="next" href="../../blog/chrome-refresh-shortcut/"><small>Next &rarr;</small><strong>Chrome Refresh Shortcut Keys for Windows, Mac and Chromebook</strong></a>
+    </div>
+  </section>
+
+  <section class="page-width faq-section" id="faq">
+    <div>
+      <span class="eyebrow">Good to know</span>
+      <h2 class="h2">Questions, answered.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open><summary><h3>Is hard refresh safe?</h3><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>Yes. It only downloads the page's files again. It does not delete your personal data.</p></details>
+      <details class="faq-item"><summary><h3>Should I hard refresh every time?</h3><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>No. It is slower and uses more data. Keep it for pages that look wrong.</p></details>
+      <details class="faq-item"><summary><h3>Is a hard refresh the same as clearing the cache?</h3><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>No. A hard refresh deals with the page you are on. Clearing the cache removes saved files for many sites.</p></details>
+    </div>
+  </section>
+
+  <section class="page-width">
+    <div class="cta-card">
+      <span class="eyebrow">Less checking. More doing.</span>
+      <h2>Skip the manual reloads.</h2>
+      <p>Free Auto Refresh does it on a timer, for Chrome and Firefox.</p>
+      <div class="install-links"><a class="button-primary" href="https://chromewebstore.google.com/detail/kppnomplbmbngkolabchhbfkhkmdemdp" target="_blank" rel="noopener">Add to Chrome <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a><a class="button-secondary" href="https://addons.mozilla.org/en-US/firefox/addon/free-auto-refresh-extension/" target="_blank" rel="noopener">Add to Firefox</a></div>
+      <div class="assurance"><span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg>Free forever</span><span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg>Private by design</span><span><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M20 6 9 17l-5-5" /> </svg>Open source</span></div>
+    </div>
+  </section>
+
+  <section class="page-width content-section" style="padding-top:32px">
+    <div class="bl-more-heading"><h2 class="h2">More from the blog</h2><a class="bl-arrow" href="../../blog/">All posts <svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></a></div>
+    <div class="bl-grid">
+      <a class="bl-card" href="../../blog/auto-refresh-blocker/"><div class="bl-card-img"><img src="../../assets/img/blog/auto-refresh-blocker.webp" alt="Stopping a page from reloading" width="1200" height="751" loading="lazy"></div><div class="bl-card-body"><span class="bl-badge">Troubleshooting</span><h3>Auto Refresh Blocker: How to Stop Pages Reloading in Chrome</h3><p>Looking for an auto refresh blocker? First find what is reloading the page. Then use the right fix: your own timer, an extension, Chrome or the site.</p><div class="bl-meta"><span>2 min read</span><i></i><span>Dec 1, 2026</span></div></div></a>
+      <a class="bl-card" href="../../blog/tabs-refresh-when-you-click-them/"><div class="bl-card-img"><img src="../../assets/img/blog/tabs-refresh-when-you-click-them.webp" alt="A sleeping browser tab waking up" width="1200" height="751" loading="lazy"></div><div class="bl-card-body"><span class="bl-badge">Troubleshooting</span><h3>Why Do My Tabs Refresh When I Click on Them?</h3><p>Tabs that reload the moment you click them were usually put to sleep to save memory. How to keep important tabs awake in Chrome, Edge and Firefox.</p><div class="bl-meta"><span>2 min read</span><i></i><span>Dec 1, 2026</span></div></div></a>
+      <a class="bl-card" href="../../blog/google-keeps-refreshing/"><div class="bl-card-img"><img src="../../assets/img/blog/google-keeps-refreshing.webp" alt="A results page jumping back to the top" width="1200" height="751" loading="lazy"></div><div class="bl-card-body"><span class="bl-badge">Troubleshooting</span><h3>Google Keeps Refreshing Itself: How to Fix It</h3><p>Google or the Google app keeps reloading on its own? Try these fixes for computers, iPhone, iPad and Android, starting with the quickest ones.</p><div class="bl-meta"><span>2 min read</span><i></i><span>Dec 1, 2026</span></div></div></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="page-width footer-main">
+    <div>
+      <a class="brand" href="../../"><img src="../../assets/logo.png" alt="Free Auto Refresh logo" width="31" height="31">Free Auto Refresh</a>
+      <p>A free, private auto refresh and page monitor extension for Chrome and Firefox.</p>
+      <p>Available in 7 languages.</p>
+    </div>
+    <div class="footer-links">
+      <h2>Explore</h2>
+      <a href="../../features/">Features</a><a href="../../use-cases/">Use cases</a><a href="../../guides/">Guides</a><a href="../../blog/">Blog</a><a href="../../faq/">FAQ</a>
+    </div>
+    <div class="footer-links">
+      <h2>Get the extension</h2>
+      <a href="../../chrome/">Chrome extension</a><a href="../../firefox/">Firefox add-on</a><a href="../../changelog/">Changelog</a>
+    </div>
+    <div class="footer-links">
+      <h2>About</h2>
+      <a href="https://github.com/al-kafi-sohag/free-auto-refresh" target="_blank" rel="noopener">GitHub</a><a href="../../privacy/">Privacy</a><a href="../../contact/">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="page-width"><span>© 2026 Al Kafi Sohag · MIT licensed</span><span>Not affiliated with Google or Mozilla</span></div></div>
+</footer>
+
+<div class="cookie" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+  This site uses Google Analytics, Ahrefs Web Analytics and Microsoft Clarity to see how its pages are used. Clarity sets cookies only if you accept. No ads. The extension itself has no analytics. <a href="../../privacy/"><strong>Privacy</strong></a>
+  <div class="install-links">
+    <button class="button-primary" id="cookieAccept" type="button">Accept</button>
+    <button class="button-secondary" id="cookieReject" type="button">Reject</button>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="../../assets/site.js"></script>
+<script src="../../assets/blog.js"></script>
+</body>
+</html>

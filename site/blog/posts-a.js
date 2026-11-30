@@ -5,26 +5,27 @@ module.exports = [
   {
     slug: "hard-refresh-on-mac",
     cat: "Shortcuts",
-    title: "Hard Refresh on Mac: Chrome, Safari & Firefox Shortcuts",
-    desc: "The exact hard refresh shortcut for Chrome, Firefox, Edge and Safari on a Mac, plus what to do on a MacBook with no Ctrl or F5 key.",
+    title: "Hard Refresh on Mac: Chrome, Safari and Firefox Shortcuts",
+    desc: "Chrome, Firefox and Edge: Command + Shift + R. Safari: Option + Command + R. No F5 or Ctrl key needed, plus what to try if the page is still old.",
     kw: ["hard refresh on mac", "hard refresh macbook", "mac hard refresh", "chrome hard refresh mac", "mac refresh shortcut"],
     h1: ["Hard refresh on Mac,", "browser by browser."],
     lede: "A normal reload can still show a saved copy of the page. A hard refresh skips that copy. On a Mac the shortcut is different for Safari than for everything else.",
     img: "guides/how-to-hard-refresh.webp", imgAlt: "Hard refresh shortcut illustration", cap: "One shortcut per browser",
     sections: [
       ["The short answer", `<p>In <strong>Chrome, Firefox and Edge</strong> on a Mac, press <strong>Command + Shift + R</strong>. That reloads the page and ignores the cached files for it.</p>
-<p>Safari is the odd one out. It has no single hard refresh key, so the steps are below.</p>`],
+<p>Safari is the odd one out: press <strong>Option + Command + R</strong>.</p>`],
       ["Shortcut table", `<ul><li><strong>Chrome:</strong> Command + Shift + R</li><li><strong>Firefox:</strong> Command + Shift + R (Shift + click on the reload button works too)</li><li><strong>Edge:</strong> Command + Shift + R</li><li><strong>Brave and Opera:</strong> Command + Shift + R</li><li><strong>Safari:</strong> see the next section</li></ul>
 <p>Holding <strong>Shift while clicking the reload button</strong> in Chrome or Firefox does the same thing if you prefer the mouse.</p>`],
-      ["Hard refresh in Safari on Mac", `<p>Safari hides the tools you need. Turn on the Develop menu once: open <strong>Safari, Settings, Advanced</strong> and tick <strong>Show features for web developers</strong>.</p>
-<p>Then press <strong>Option + Command + E</strong> to empty the caches and press <strong>Command + R</strong> to reload. Two steps, but it does the same job as a hard refresh.</p>`],
+      ["Hard refresh in Safari on Mac", `<p>Press <strong>Option + Command + R</strong>. Safari calls this <strong>Reload Page From Origin</strong>. You can also hold Shift and click the reload button.</p>
+<p>If the page is still old, empty the caches. Turn on the Develop menu once: open <strong>Safari, Settings, Advanced</strong> and tick <strong>Show features for web developers</strong>.</p>
+<p>Then press <strong>Option + Command + E</strong> to empty the caches and press <strong>Command + R</strong> to reload.</p>`],
       ["No Ctrl or F5 key on a MacBook?", `<p>You do not need them. Windows guides tell you to press Ctrl + F5, and MacBooks do not have an F5 key in the same place. Use Command + Shift + R instead, as above.</p>`],
       ["What a hard refresh does not do", `<p>It does not log you out, delete passwords or clear cookies. It only asks the website for fresh copies of its files for that one page. If a page still looks wrong after a hard refresh, <a href="{root}blog/empty-cache-and-hard-reload/">the next step is Empty Cache and Hard Reload</a>.</p>`],
       ["Want the page to reload on its own?", `<p>If you are hard refreshing over and over to watch for a change, a timer does it for you. <a href="{root}features/hard-reload-bypass-cache/">Free Auto Refresh can bypass the cache on every reload</a> and run on any interval from one second up.</p>`],
     ],
     faqs: [
       ["What is the hard refresh shortcut for Chrome on a Mac?", "Command + Shift + R. Shift + click on the reload button also works."],
-      ["Is there a hard refresh in Safari?", "Not as one key. Enable the Develop menu, press Option + Command + E to empty caches, then Command + R."],
+      ["Is there a hard refresh in Safari?", "Yes. Press Option + Command + R. If the page is still old, enable the Develop menu, press Option + Command + E to empty caches, then Command + R."],
       ["Will a hard refresh delete my cookies?", "No. It only skips saved copies of the page's files. You stay signed in."],
     ],
     related: [["How to hard refresh (all browsers)", "guides/how-to-hard-refresh/"], ["Hard refresh on Windows and Linux", "blog/hard-refresh-windows-linux/"], ["Chrome Ctrl+F5 explained", "blog/chrome-ctrl-f5-force-reload/"]],
@@ -57,8 +58,8 @@ module.exports = [
   {
     slug: "chrome-ctrl-f5-force-reload",
     cat: "Shortcuts",
-    title: "Chrome Ctrl+F5 and Force Reload: What Each One Does",
-    desc: "Ctrl+F5, Ctrl+Shift+R, Shift+click and F5: which force reload shortcut Chrome uses, what changes between them and when to use each.",
+    title: "What Does Ctrl+F5 Do in Chrome? Force Reload Explained",
+    desc: "Ctrl+F5 reloads the page and skips Chrome's saved files. See how it differs from F5, Ctrl+Shift+R and Shift+click, and when to use each.",
     kw: ["chrome ctrl f5", "chrome force refresh", "chrome force reload", "ctrl f5 chrome"],
     h1: ["Chrome Ctrl+F5 and", "force reload."],
     lede: "People say force refresh, hard reload and Ctrl+F5 as if they were different things. In Chrome they are the same family of shortcut. This page sorts them out.",
@@ -107,8 +108,8 @@ module.exports = [
   {
     slug: "browser-keeps-refreshing-by-itself",
     cat: "Troubleshooting",
-    title: "Why Does My Browser Keep Refreshing by Itself? 8 Causes",
-    desc: "Page or tab reloading on its own? Eight real causes in Chrome and Firefox, from extensions and Memory Saver to a stuck F5 key, and how to fix each.",
+    title: "Why Does Chrome Keep Refreshing Pages? 8 Causes and Fixes",
+    desc: "Tabs or pages reloading on their own? Check 8 common causes in Chrome and Firefox, from extensions and Memory Saver to a stuck F5 key. Easiest fixes first.",
     kw: ["webpage keeps refreshing", "browser keeps refreshing by itself", "site keeps refreshing itself", "why does my page keep refreshing"],
     h1: ["Why your browser keeps", "refreshing by itself."],
     lede: "A page that reloads on its own is annoying, and it nearly always has a boring cause. Work down this list, easiest checks first.",
@@ -133,8 +134,8 @@ module.exports = [
   {
     slug: "stop-website-from-refreshing-itself",
     cat: "Troubleshooting",
-    title: "How to Stop a Website From Refreshing Itself in Chrome",
-    desc: "How websites refresh themselves (meta refresh and scripts), what you can block in Firefox and Chrome, and workarounds that do work.",
+    title: "Website Keeps Refreshing Itself? How to Stop It",
+    desc: "Find out why a website reloads itself, what you can block in Firefox and Chrome, and which workarounds help when there is no off switch.",
     kw: ["how to stop a website from refreshing itself", "how to stop a web page from automatically refreshing chrome", "how to stop refreshing page in chrome", "stop autorefresh"],
     h1: ["Stop a website from", "refreshing itself."],
     lede: "When the site itself reloads the page, no extension setting will fix it. First, understand how sites do it. Then you can pick the right workaround.",
@@ -202,8 +203,8 @@ module.exports = [
   {
     slug: "auto-refresh-brave",
     cat: "Browsers",
-    title: "Auto Refresh in Brave: Install and Set a Timer",
-    desc: "Brave runs Chrome extensions, so a free auto refresh extension works. Install it, set a timer and keep Brave's tab sleeping from interfering.",
+    title: "Brave Auto Refresh: Add a Free Timer Extension",
+    desc: "Make Brave reload a tab every few seconds or minutes. Install a free extension from the Chrome Web Store, set your timer and keep the tab from sleeping.",
     kw: ["auto refresh brave", "brave auto refresh extension", "auto refresh brave browser", "brave refresh page automatically"],
     h1: ["Auto refresh in", "Brave."],
     lede: "Brave is Chromium-based and installs extensions from the Chrome Web Store directly, so auto refresh works the same as in Chrome.",
@@ -224,8 +225,8 @@ module.exports = [
   {
     slug: "auto-refresh-opera-gx",
     cat: "Browsers",
-    title: "Auto Refresh in Opera and Opera GX: Step by Step",
-    desc: "Opera and Opera GX can run Chrome extensions with one helper add-on. Here is how to install a free auto refresh extension and set a timer.",
+    title: "Opera Auto Refresh: Free Setup for Opera and Opera GX",
+    desc: "Make a tab reload on a timer in Opera or Opera GX. Add the Chrome extension helper, install a free auto refresh extension and press start.",
     kw: ["opera gx auto refresh", "auto refresh extension opera", "auto refresh opera", "opera refresh page automatically"],
     h1: ["Auto refresh in", "Opera and Opera GX."],
     lede: "Opera has its own add-ons store, but it can also run Chrome extensions once you add a helper. After that, auto refresh works like in Chrome.",

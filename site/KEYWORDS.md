@@ -144,3 +144,25 @@ Indexed 69 pages; not indexed 15 (8 redirect, 3 alternate canonical, 4 discovere
 - <100: instagram / outlook / facebook keeps refreshing, website last updated, auto refresh excel.
 
 Other topics in posts-e.js come from Google search suggestions (no volume data).
+
+## Research for blog posts 61-80 (1 Dec 2026)
+
+**Search Console** (last 3 months, web): 37 clicks, 9.93k impressions, CTR 0.4%, average position 32.1, 888 queries.
+- `/blog/browser-keeps-refreshing-by-itself/`: 2,106 impressions, position 7.7, 0.4% CTR. Title and description worth rewriting.
+- `/blog/hard-refresh-on-mac/`: 1,150 impressions, position 13.8, 0 clicks.
+- `/blog/website-change-detection-free/`: 2,466 impressions at position 77. No new "notify me when a page changes" posts
+  were added, to avoid competing with it.
+- Gaps used for new posts: Safari / Firefox hard refresh, Mac and Chrome refresh shortcuts, auto refresh blocker,
+  Google keeps refreshing, tabs refresh on click, SEO change alerts, Google price drop alert.
+
+**GA4:** not read. The signed-in Google account had no access to property 564807940.
+
+**Free Ahrefs keyword generator:** returned no results this time, so there is no new volume data.
+Other topics come from Google search suggestions (US, English; no volume data).
+
+### Title and description rewrites (1 Dec 2026)
+
+Rewritten on 8 pages: browser-keeps-refreshing-by-itself, hard-refresh-on-mac, stop-website-from-refreshing-itself,
+auto-refresh-brave, chrome-ctrl-f5-force-reload, auto-refresh-opera-gx (blog), guides/how-to-stop-auto-refresh and
+use-cases/sports-scores (both edited directly in docs/; site/pages.js not changed). The Safari section of
+hard-refresh-on-mac was corrected. Compare CTR in Search Console a few weeks after these go live.

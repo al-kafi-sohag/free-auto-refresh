@@ -10,7 +10,7 @@ const path = require("path");
 const DOCS = path.resolve(__dirname, "..", "..", "docs");
 const SITE = "https://freeautorefresh.com";
 const DATE = "2026-11-18";
-const posts = [...require("./posts-a"), ...require("./posts-b"), ...require("./posts-c"), ...require("./posts-d"), ...require("./posts-e")];
+const posts = [...require("./posts-a"), ...require("./posts-b"), ...require("./posts-c"), ...require("./posts-d"), ...require("./posts-e"), ...require("./posts-f")];
 const LATEST = posts.map((p) => p.date || DATE).sort().pop();
 
 const shell = fs.readFileSync(path.join(DOCS, "guides", "how-to-stop-auto-refresh", "index.html"), "utf8").replace(/\r\n/g, "\n");
