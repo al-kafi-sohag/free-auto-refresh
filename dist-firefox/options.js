@@ -355,6 +355,8 @@ function translate() {
   document.title = I.t("opt.title");
 }
 
+globalThis.ARSupport.wireLinks(document);
+
 async function load() {
   await I.init();
   ({ cfg, pinned, profiles, presets, pages } = await S.loadPrefs());

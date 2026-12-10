@@ -14,6 +14,7 @@ const FILES = [
   "i18n.js",
   "settings.js",
   "ui.js",
+  "support.js",
   "popup.html",
   "popup.js",
   "popup.css",
