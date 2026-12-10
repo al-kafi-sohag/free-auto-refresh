@@ -186,6 +186,17 @@
       "opt.backup.errJson": "That file isn't valid JSON.",
       "opt.backup.errApp": "That file wasn't exported from Free Auto Refresh.",
 
+      "fb.title": "Is Free Auto Refresh helping you?",
+      "fb.text": "I'm one person building this in my spare time, and it will always be free, with no ads. If it has saved you even a few minutes, a short review or a few honest words would mean a lot to me. It also helps others find it.",
+      "fb.rate": "Leave a review",
+      "fb.send": "Send feedback",
+      "fb.later": "Maybe later",
+      "fb.done": "I already did, thanks",
+      "support.text": "Free forever, made with care by one person.",
+      "support.link": "Buy me a coffee ☕",
+      "opt.support.title": "Support this free tool",
+      "opt.support.hint": "Free Auto Refresh has no ads, no tracking and no paid version. It's built and looked after by one person, in the evenings and on weekends. If it has made your day a little easier, a coffee, a review or a few words of feedback keeps me going. Thank you, truly.",
+
       "flash.saved": "Saved",
       "flash.pinned": "Pinned to the popup",
       "flash.unpinned": "Unpinned",

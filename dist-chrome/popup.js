@@ -299,6 +299,18 @@ function translate() {
   set("shortcut", shortcutKey || I.t("shortcut.notSet"));
 }
 
+/* ---------- support and feedback ---------- */
+const Support = globalThis.ARSupport;
+const hideFeedback = () => $("feedbackCard").classList.add("hidden");
+
+Support.wireLinks(document, hideFeedback);
+$("feedbackLater").addEventListener("click", hideFeedback);
+$("feedbackLaterText").addEventListener("click", hideFeedback);
+$("feedbackDone").addEventListener("click", async () => {
+  await Support.markDone();
+  hideFeedback();
+});
+
 /* ---------- init ---------- */
 async function load() {
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
@@ -326,6 +338,8 @@ async function load() {
   render();
   checkContent();
   setInterval(tick, 250);
+
+  if (await Support.shouldAsk()) $("feedbackCard").classList.remove("hidden");
 }
 
 load();
