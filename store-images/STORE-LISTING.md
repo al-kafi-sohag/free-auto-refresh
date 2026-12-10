@@ -1,3 +1,12 @@
+# Store listing
+
+**1.3.0 (Chrome):** title and summary now come from `manifest.json` ("Free Auto Refresh: Auto Reload & Page Monitor"
+and the new summary). The dashboard description is in `chrome-description-1.3.0.txt`. Images were redesigned with
+a dark theme; regenerate them as described below. The GitHub repository is private from 1.3.0, so the listing
+links only to https://freeautorefresh.com/ (support: https://freeautorefresh.com/contact/).
+
+The 1.2.0 notes below are kept for Firefox.
+
 # Store listing for 1.2.0
 
 Copy-and-paste texts for the Chrome Web Store and Firefox Add-ons, written from the keyword

@@ -1,0 +1,51 @@
+Free Auto Refresh reloads any tab automatically on a fixed or random timer, and tells you the moment a page changes. It is free forever, with no account, no ads and no tracking. Everything runs inside your browser.
+
+⏱ AUTO REFRESH ANY PAGE
+Pick a quick preset or type your own seconds. Give Min and Max the same value for a fixed interval, or different values for a new random wait before every reload. Every tab has its own timer and its own settings.
+
+🔔 WEBSITE CHANGE DETECTION WITH ALERTS
+Stop refreshing and get a desktop notification when:
+• text appears on the page ("In stock", "Available", your name)
+• text disappears ("Sold out", "Pending")
+• the page content changes, or just one part of it (optional CSS selector)
+It waits for the page to finish loading before checking, so late content is not missed.
+
+📌 REMEMBERS YOUR PAGES
+Turn on "Remember this page" and auto refresh starts again by itself when that page is reopened, even after a browser restart. Press Stop to forget it.
+
+📊 LIVE COUNTER
+A small movable counter on the page shows the refresh count and countdown, with pause and stop buttons. The toolbar icon can show the refresh count or the time until the next reload.
+
+✋ SMART PAUSE
+Holds the refresh while you type in a form, and optionally while you click or scroll, so the page never reloads while you are using it. Keep scroll position brings you back to the same spot after each reload.
+
+⚡ EVERYTHING ELSE YOU NEED
+• Your own quick presets
+• Stop after a number of minutes or refreshes
+• Hard reload (bypass the cache)
+• Keep the tab awake so the browser does not put it to sleep
+• Keyboard shortcut: Alt+Shift+R starts or stops the current tab
+• Profiles: save named sets of settings and switch in one click
+• Export and import your settings
+• A plain-language explanation next to every setting
+• Dark mode
+• 7 languages: English, Romanian, Russian, Chinese (Simplified), Japanese, Bengali, Thai
+
+🎯 WHAT PEOPLE USE IT FOR
+• Restock and "back in stock" alerts
+• Price drop alerts
+• Ticket sales, appointment and visa slots
+• Order, application and exam result pages
+• Live dashboards, status pages and wall screens
+• Job boards, auctions and live scores
+• Web development: reload a page while you work on it
+
+🔒 PRIVATE BY DESIGN
+No data is collected and nothing is sent anywhere. Your settings stay in your browser. Site access is used only to refresh and watch the pages you choose.
+
+Note: browsers do not let extensions run on browser pages (chrome://), the Chrome Web Store or the built-in PDF viewer.
+
+💙 MADE BY ONE PERSON
+Free Auto Refresh is built and looked after by one developer, and it will stay free. If it saves you time, a review here means a lot and helps others find it.
+
+Guides, FAQ and feedback: https://freeautorefresh.com/

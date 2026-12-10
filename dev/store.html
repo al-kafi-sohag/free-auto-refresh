@@ -11,7 +11,7 @@
       background: radial-gradient(900px 600px at 85% 20%, #dbe8ff 0%, rgba(219,232,255,0) 70%), linear-gradient(135deg, #f3f7ff 0%, #e9f0ff 100%);
     }
     .canvas { height: 100%; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; padding: 0 72px; }
-    h1 { font-size: 60px; line-height: 1.08; margin: 0 0 22px; font-weight: 800; letter-spacing: -1px; white-space: pre-line; }
+    h1 { font-size: 60px; line-height: 1.08; margin: 0 0 22px; font-weight: 800; letter-spacing: -1px; }
     p.sub { font-size: 25px; line-height: 1.45; margin: 0; color: #33416b; max-width: 520px; }
     .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 20px; margin-bottom: 34px; }
     .brand img { width: 40px; height: 40px; }
@@ -59,6 +59,50 @@
     body.marquee .canvas { grid-template-columns: 1.15fr .85fr; padding: 0 90px; }
     body.marquee h1 { font-size: 68px; }
     body.marquee p.sub { font-size: 27px; max-width: 640px; }
+
+    /* ---------- premium dark theme (1.3.0) ---------- */
+    body {
+      color: #fff;
+      background:
+        radial-gradient(700px 520px at 78% 38%, rgba(59,130,246,.38) 0%, rgba(59,130,246,0) 70%),
+        radial-gradient(520px 420px at 8% 100%, rgba(139,92,246,.28) 0%, rgba(139,92,246,0) 70%),
+        linear-gradient(140deg, #0a1022 0%, #0f1a36 55%, #121a3a 100%);
+    }
+    body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .35;
+      background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+      background-size: 40px 40px; mask-image: radial-gradient(ellipse at 70% 40%, #000 0%, transparent 75%); }
+    .brand { color: #fff; }
+    h1 { color: #fff; }
+    h1 .accent { background: linear-gradient(90deg, #60a5fa 0%, #a78bfa 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    p.sub { color: #b9c4e4; }
+    .trust { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+    .trust span { display: inline-flex; align-items: center; gap: 7px; font-size: 16px; font-weight: 600; color: #dbe5ff;
+                  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); border-radius: 999px; padding: 7px 14px; }
+    .trust span::before { content: "✓"; color: #4ade80; font-weight: 800; }
+    .pop, .win { box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.10), 0 0 80px rgba(96,165,250,.25); }
+    .note { box-shadow: 0 24px 50px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.1); color: #0f1f4b; }
+    .chips span { background: rgba(255,255,255,.08); color: #fff; box-shadow: 0 0 0 1px rgba(255,255,255,.14); }
+
+    /* small promo tile: icon left, text right */
+    /* headless Chrome won't open a window under ~500px wide, so pin the tile's own size */
+    body.tile { width: 440px; height: 280px; }
+    body.tile .canvas { grid-template-columns: auto 1fr; text-align: left; padding: 0 30px; gap: 20px; align-content: center; }
+    body.tile .tile-icon { width: 92px; height: 92px; filter: drop-shadow(0 10px 28px rgba(96,165,250,.55)); }
+    body.tile .brand { display: block; font-size: 29px; line-height: 1.1; margin: 0 0 8px; }
+    body.tile p.sub { font-size: 16.5px; line-height: 1.35; }
+    body.tile .trust { margin-top: 12px; gap: 6px; }
+    body.tile .trust span { font-size: 12px; padding: 4px 9px; gap: 5px; }
+
+    /* marquee: browser window with the live counter and a match notification */
+    body.marquee .canvas { grid-template-columns: 1fr 1fr; padding: 0 80px; }
+    body.marquee .canvas { grid-template-columns: 1.05fr .95fr; gap: 50px; }
+    body.marquee .brand { margin-bottom: 22px; }
+    body.marquee h1 { font-size: 50px; margin-bottom: 16px; }
+    body.marquee p.sub { font-size: 21px; max-width: 560px; }
+    body.marquee .trust { margin-top: 22px; }
+    body.marquee .trust span { font-size: 15px; }
+    body.marquee .win { width: 540px; height: 370px; }
+    body.marquee .note { left: -50px; right: auto; bottom: 60px; top: auto; }
   </style>
 </head>
 <body>
@@ -77,10 +121,11 @@
     const SHOTS = {
       1: { title: "Auto Refresh,\nYour Way", sub: "Reload any tab on a fixed or random timer. Simple by default, with advanced settings when you need them.",
            local: { lang: "en", pinned: [] } },
-      2: { title: "Watch Pages\nfor Changes", sub: "Stops and notifies you when text appears, disappears, or the page content changes.",
+      2: { trust: ["Restock alerts", "Price drops", "Tickets"], title: "Watch Pages\nfor Changes", sub: "Stops and notifies you when text appears, disappears, or the page content changes.",
            local: { lang: "en", pinned: ["watchMode", "waitLoad", "notify"], defaults: { min: 15, max: 30, watchMode: "appears", watchText: "In stock" } },
            note: true },
-      3: { title: "See Every\nRefresh Live", sub: "Refresh count, countdown, pause and stop, right on the page and on the toolbar icon.", badge: true },
+      3: { title: "See Every\nRefresh Live", sub: "Refresh count, countdown, pause and stop, right on the page and on the toolbar icon.", badge: true,
+           trust: ["Live countdown", "Pause & stop", "Toolbar badge"] },
       4: { title: "Remembers\nYour Pages", sub: "Turn on Remember this page and it starts again by itself when the page is reopened, even after a browser restart.",
            local: { lang: "en", pinned: ["remember", "keepAlive"], defaults: { min: 300, max: 300, remember: true } } },
       5: { title: "Quick Presets,\nYour Times", sub: "Edit the preset buttons to the intervals you actually use. Add your own, remove the rest.",
@@ -91,11 +136,13 @@
                     defaults: { pauseOnClick: true, pauseOnScroll: true, keepScroll: true } } },
       7: { title: "Speaks\n7 Languages", sub: "Follows your browser language, or choose one yourself.", chips: true,
            local: { lang: "ro", pinned: ["durationMin", "maxRefreshes", "watchMode"] } },
-      small: { tile: "tile", sub: "Auto reload any tab. Get alerted when a page changes." },
-      marquee: { tile: "marquee", title: "Free Auto Refresh", sub: "Auto reload any tab on a fixed or random timer, and get alerted when a page changes. Free, private, in 7 languages.",
-                 local: { lang: "en", pinned: ["watchMode"], defaults: { watchMode: "appears", watchText: "In stock" } } },
+      small: { tile: "tile", sub: "Auto reload any tab and get alerted when a page changes." },
+      marquee: { tile: "marquee", title: "Auto refresh any tab.\nKnow when it changes.", sub: "Fixed or random timers, page watching with desktop alerts, and a live counter. Free, private, in 7 languages.",
+                 badge: true, note: true, trust: ["Free forever", "No ads", "No tracking", "7 languages"] },
     };
 
+const TRUST = (items) => `<div class="trust">${items.map((t) => `<span>${t}</span>`).join("")}</div>`;
+    const DEFAULT_TRUST = ["Free forever", "No ads", "No tracking"];
     const id = new URLSearchParams(location.search).get("shot") || "1";
     const shot = SHOTS[id];
     const canvas = document.getElementById("canvas");
@@ -103,13 +150,16 @@
     if (shot.tile) document.body.classList.add(shot.tile);
 
     if (shot.tile === "tile") {
-      canvas.innerHTML = `<div>${brand}<p class="sub"></p></div>`;
+      canvas.innerHTML = `<img class="tile-icon" src="../icons/icon-128.png" alt=""><div><div class="brand">Free Auto Refresh</div><p class="sub"></p>${TRUST(["Free", "No ads", "Private"])}</div>`;
     } else {
       canvas.innerHTML = `<div>${brand}<h1></h1><p class="sub"></p><div id="extra"></div></div><div class="visual" id="visual"></div>`;
-      canvas.querySelector("h1").textContent = shot.title;
+      const lines = shot.title.split("\n");
+      const esc = (t) => t.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+      canvas.querySelector("h1").innerHTML = lines.map((l, i) => i === lines.length - 1 ? `<span class="accent">${esc(l)}</span>` : esc(l)).join("<br>");
     }
 
     canvas.querySelector(".sub").textContent = shot.sub;
+    if (shot.tile !== "tile") document.getElementById("extra").insertAdjacentHTML("beforeend", shot.chips ? "" : TRUST(shot.trust || DEFAULT_TRUST));
     if (shot.chips) {
       document.getElementById("extra").innerHTML = `<div class="chips">${LANGS.map((l) => `<span>${l}</span>`).join("")}</div>`;
     }
@@ -128,7 +178,8 @@
               <span class="btn">❚❚</span><span class="btn">■</span></div>
             <div class="prog"><i></i></div>
           </div>
-        </div>`;
+        </div>` + (shot.note ? `<div class="note"><img src="../icons/icon-128.png" alt=""><div><b>Auto Refresh: match found</b>"In stock" appeared. Refreshes: 14.</div></div>` : "");
+      document.title = "ready";
     } else if (visual) {
       // The real popup, in the state this shot needs
       localStorage.setItem("mock-chrome-local", JSON.stringify(shot.local));
