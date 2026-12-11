@@ -8,3 +8,5 @@ date,page,change,reason,check_after,result
 2026-12-01,/guides/how-to-stop-auto-refresh/,Rewrote title and description,Impressions but few clicks,2026-12-22,
 2026-12-01,/use-cases/sports-scores/,Rewrote title and description,Impressions but few clicks,2026-12-22,
 2026-12-01,/blog/ (20 posts in posts-f.js),Published 20 new blog posts,Search Console and Google suggestion gaps,2026-12-29,
+2026-12-12,/blog/ (20 posts in posts-g.js),Published 20 new blog posts (8 page-change monitoring cluster + 12 refresh topics),Change-monitoring queries at position 65-90 with one page; refresh gaps,2027-01-02,
+2026-12-12,/blog/website-change-detection-free/,Added links to the 8 new monitoring posts,Build a topic cluster around the hub page (5.1k impressions at position 77),2027-01-02,

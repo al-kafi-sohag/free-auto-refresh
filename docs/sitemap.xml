@@ -42,7 +42,7 @@
   <url><loc>https://freeautorefresh.com/feedback/</loc><lastmod>2026-11-12</lastmod><priority>0.4</priority></url>
   <url><loc>https://freeautorefresh.com/report-issue/</loc><lastmod>2026-11-12</lastmod><priority>0.4</priority></url>
   <url><loc>https://freeautorefresh.com/</loc><lastmod>2026-11-12</lastmod><priority>1.0</priority></url>
-  <url><loc>https://freeautorefresh.com/blog/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/</loc><lastmod>2026-12-12</lastmod><priority>0.8</priority></url>
   <url><loc>https://freeautorefresh.com/blog/hard-refresh-on-mac/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeautorefresh.com/blog/empty-cache-and-hard-reload/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeautorefresh.com/blog/chrome-ctrl-f5-force-reload/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
@@ -123,4 +123,24 @@
   <url><loc>https://freeautorefresh.com/blog/how-to-reload-chrome-extension/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeautorefresh.com/blog/google-price-drop-alerts/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://freeautorefresh.com/blog/seo-change-alerts/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/monitor-part-of-a-web-page/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/monitor-website-changes-without-account/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/monitor-page-behind-login/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/alert-when-text-appears-on-page/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/alert-when-text-disappears-from-page/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/page-change-alerts-false-alarms/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/rss-feed-vs-page-change-monitor/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/government-visa-website-update-alerts/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/microsoft-teams-keeps-refreshing/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/discord-keeps-reloading/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/reddit-keeps-refreshing/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/whatsapp-web-keeps-reloading/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/chatgpt-keeps-reloading/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/pull-to-refresh-not-working-chrome-android/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/auto-refresh-page-android/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/auto-refresh-incognito-private-window/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/auto-refresh-vivaldi/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/jira-board-auto-refresh/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/salesforce-dashboard-auto-refresh/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://freeautorefresh.com/blog/looker-studio-auto-refresh/</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
 </urlset>

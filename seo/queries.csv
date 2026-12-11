@@ -49,3 +49,53 @@ date,query,clicks,impressions,ctr,position
 2026-12-09,hard refresh mac,0,50,0,32.5
 2026-12-09,hard refresh safari,0,47,0,30.8
 2026-12-09,auto refresh chrome,0,46,0,43.3
+2026-12-12,auto refresh,0,645,0,13.3
+2026-12-12,auto refresh extension firefox,0,180,0,8.9
+2026-12-12,monitor website changes,0,161,0,88.1
+2026-12-12,auto refresh firefox,2,144,1.4,7.2
+2026-12-12,web page monitor changes,0,141,0,87.7
+2026-12-12,website change checker,0,123,0,83.1
+2026-12-12,notify when page changes,0,116,0,64.9
+2026-12-12,alert of web page change,0,114,0,77.9
+2026-12-12,website change monitor,0,114,0,82
+2026-12-12,track webpage changes,0,114,0,89.1
+2026-12-12,get alerts when a web page changes,0,112,0,74.9
+2026-12-12,detect web page change,0,110,0,80.5
+2026-12-12,seo change alerts,0,110,0,85.2
+2026-12-12,web page change,0,109,0,90.2
+2026-12-12,set up alert when webpage changes,0,107,0,69.3
+2026-12-12,get notified when a web page changes,0,107,0,72.5
+2026-12-12,track website changes,0,105,0,91.1
+2026-12-12,website change detection,0,104,0,77.4
+2026-12-12,web page change monitoring,0,104,0,90.9
+2026-12-12,web page change alert,0,102,0,77
+2026-12-12,watch web page for changes,0,102,0,80.8
+2026-12-12,hard refresh chrome mac,0,101,0,12.6
+2026-12-12,webpage change notification,0,100,0,71.4
+2026-12-12,page update alert,0,100,0,72.1
+2026-12-12,web page change notification,0,99,0,76.1
+2026-12-12,notify me when a web page changes,0,98,0,70.2
+2026-12-12,notify when webpage changes,0,97,0,74.4
+2026-12-12,webpage update alert,0,96,0,65.1
+2026-12-12,alert me when a web page changes,0,95,0,69.7
+2026-12-12,alert when webpage changes,0,94,0,75.8
+2026-12-12,monitor web page change,0,94,0,88.7
+2026-12-12,website updates,0,93,0,64.3
+2026-12-12,webpage update notification,0,93,0,71
+2026-12-12,page change notification,0,91,0,70.9
+2026-12-12,page change alert,0,91,0,77.8
+2026-12-12,monitor web page for change,0,91,0,92
+2026-12-12,webpage change detection,0,89,0,79.2
+2026-12-12,monitor web pages for changes,0,88,0,89.2
+2026-12-12,auto refresh chrome,0,84,0,27.7
+2026-12-12,webpage change alert,0,84,0,77.9
+2026-12-12,webpage change,0,83,0,88.8
+2026-12-12,monitor website for changes,0,77,0,90.6
+2026-12-12,auto refresh extension,0,69,0,20.9
+2026-12-12,bidding extension,0,69,0,85.2
+2026-12-12,monitor web page for changes,0,66,0,85.2
+2026-12-12,hard refresh mac,0,65,0,31.7
+2026-12-12,website change monitoring,0,65,0,80.1
+2026-12-12,monitor web page changes,0,64,0,86.4
+2026-12-12,why do pages in chrome reload constantly,0,62,0,9.5
+2026-12-12,как посмотреть последние изменения на сайте,0,60,0,70.8

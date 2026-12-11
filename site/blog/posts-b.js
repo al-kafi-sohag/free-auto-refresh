@@ -91,6 +91,7 @@ module.exports = [
 <p>The trade-off: the browser must stay open with the tab loaded. Everything is checked locally and nothing is sent anywhere.</p>`],
       ["5. Checking by hand", `<p>Still valid for pages you rarely care about. For anything urgent, automate it.</p>`],
       ["Which should you pick?", `<p>Use the site's own alert if there is one. For pages without it, use a hosted service for set-and-forget checks, or an extension when you want instant, private alerts and the page is already open.</p>`],
+      ["Guides for specific cases", `<ul><li><a href="{root}blog/alert-when-text-appears-on-page/">Get an alert when specific text appears</a></li><li><a href="{root}blog/alert-when-text-disappears-from-page/">Get notified when text disappears</a></li><li><a href="{root}blog/monitor-part-of-a-web-page/">Monitor just one part of a page</a></li><li><a href="{root}blog/monitor-page-behind-login/">Monitor a page that needs a login</a></li><li><a href="{root}blog/monitor-website-changes-without-account/">Monitor changes without an account</a></li><li><a href="{root}blog/page-change-alerts-false-alarms/">Stop false page change alarms</a></li><li><a href="{root}blog/rss-feed-vs-page-change-monitor/">RSS feed or page change monitor?</a></li><li><a href="{root}blog/government-visa-website-update-alerts/">Alerts when a government or visa page updates</a></li></ul>`],
     ],
     faqs: [
       ["Can I monitor a page for a word?", "Yes. Free Auto Refresh can stop and notify when text appears or disappears."],

@@ -166,3 +166,19 @@ Rewritten on 8 pages: browser-keeps-refreshing-by-itself, hard-refresh-on-mac, s
 auto-refresh-brave, chrome-ctrl-f5-force-reload, auto-refresh-opera-gx (blog), guides/how-to-stop-auto-refresh and
 use-cases/sports-scores (both edited directly in docs/; site/pages.js not changed). The Safari section of
 hard-refresh-on-mac was corrected. Compare CTR in Search Console a few weeks after these go live.
+
+## Research for blog posts 81-100 (12 Dec 2026)
+
+**Search Console** (28 days to 9 Dec, web): 160 clicks, 37.1k impressions, CTR 0.4%, average position 22.7.
+- The "notify me when a page changes" cluster has 40+ queries with 60-160 impressions each, all at position 65-90.
+  `/blog/website-change-detection-free/` alone gets 5,126 impressions at position 76.9. One page cannot rank for all of
+  them, so eight narrow supporting posts were added (posts-g.js), each linking back to it, and the hub now links to them:
+  watch one part of a page, text appears, text disappears, page behind a login, no account, false alarms, RSS vs monitor,
+  government and visa pages.
+- The other twelve cover refresh topics with no page yet (Google search suggestions, no volume data): Teams, Discord,
+  Reddit, WhatsApp Web and AI chat pages that keep reloading; pull to refresh on Android; auto refresh on Android;
+  Incognito; Vivaldi; Jira, Salesforce and Looker Studio dashboards.
+- Fact check against the code (content.js): the CSS selector only applies to the "content changes" rule. The "appears"
+  and "disappears" rules search the whole page and ignore capital letters. One watch per tab.
+
+**Ahrefs, SERP checks and Keyword Planner:** not run this time.
