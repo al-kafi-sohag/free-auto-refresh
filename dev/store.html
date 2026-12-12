@@ -137,12 +137,13 @@
       7: { title: "Speaks\n7 Languages", sub: "Follows your browser language, or choose one yourself.", chips: true,
            local: { lang: "ro", pinned: ["durationMin", "maxRefreshes", "watchMode"] } },
       small: { tile: "tile", sub: "Auto reload any tab and get alerted when a page changes." },
-      marquee: { tile: "marquee", title: "Auto refresh any tab.\nKnow when it changes.", sub: "Fixed or random timers, page watching with desktop alerts, and a live counter. Free, private, in 7 languages.",
-                 badge: true, note: true, trust: ["Free forever", "No ads", "No tracking", "7 languages"] },
+      marquee: { tile: "marquee", title: "Auto refresh any tab.\nKnow when it changes.", sub: "Fixed or random timers, page watching with desktop alerts, and a live counter. Private, in 7 languages.",
+                 badge: true, note: true, trust: ["No ads", "No tracking", "7 languages"] },
     };
 
 const TRUST = (items) => `<div class="trust">${items.map((t) => `<span>${t}</span>`).join("")}</div>`;
-    const DEFAULT_TRUST = ["Free forever", "No ads", "No tracking"];
+    // Chrome Web Store policy (rejection "Red Nickel", Dec 2026): no "free", "premium", "new", "#1" style badges in images.
+    const DEFAULT_TRUST = ["No ads", "No tracking", "7 languages"];
     const id = new URLSearchParams(location.search).get("shot") || "1";
     const shot = SHOTS[id];
     const canvas = document.getElementById("canvas");
@@ -150,7 +151,7 @@ const TRUST = (items) => `<div class="trust">${items.map((t) => `<span>${t}</spa
     if (shot.tile) document.body.classList.add(shot.tile);
 
     if (shot.tile === "tile") {
-      canvas.innerHTML = `<img class="tile-icon" src="../icons/icon-128.png" alt=""><div><div class="brand">Free Auto Refresh</div><p class="sub"></p>${TRUST(["Free", "No ads", "Private"])}</div>`;
+      canvas.innerHTML = `<img class="tile-icon" src="../icons/icon-128.png" alt=""><div><div class="brand">Free Auto Refresh</div><p class="sub"></p>${TRUST(["No ads", "Private"])}</div>`;
     } else {
       canvas.innerHTML = `<div>${brand}<h1></h1><p class="sub"></p><div id="extra"></div></div><div class="visual" id="visual"></div>`;
       const lines = shot.title.split("\n");
@@ -188,6 +189,8 @@ const TRUST = (items) => `<div class="trust">${items.map((t) => `<span>${t}</spa
       const frame = visual.querySelector("iframe");
       frame.addEventListener("load", () => setTimeout(() => {
         const doc = frame.contentDocument;
+        // The popup's support line says "Free forever": keep it out of store images (see DEFAULT_TRUST).
+        doc.querySelector('[data-i18n="support.text"]')?.closest("p")?.remove();
         if (shot.after) shot.after(doc);
         setTimeout(() => {
           const h = doc.body.scrollHeight;
